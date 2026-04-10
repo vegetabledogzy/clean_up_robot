@@ -1,0 +1,10 @@
+[project_default]
+# 下面的是公共配置, 按需修改
+run_mode = "eval"
+
+use_alloc = false
+use_rainbow = false
+
+# 设置的actor, learner地址
+actor_addrs = {train_one = ["127.0.0.1:8888"]}
+learner_addrs = {train_one = ["127.0.0.1:9999"]}
